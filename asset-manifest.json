@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Mokeke20/luct-reporting-app2.git/static/css/main.ce2c6144.css",
+    "main.js": "/Mokeke20/luct-reporting-app2.git/static/js/main.6505b4ce.js",
+    "index.html": "/Mokeke20/luct-reporting-app2.git/index.html",
+    "main.ce2c6144.css.map": "/Mokeke20/luct-reporting-app2.git/static/css/main.ce2c6144.css.map",
+    "main.6505b4ce.js.map": "/Mokeke20/luct-reporting-app2.git/static/js/main.6505b4ce.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ce2c6144.css",
+    "static/js/main.6505b4ce.js"
+  ]
+}
