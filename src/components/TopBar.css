@@ -1,0 +1,58 @@
+ /* ----------  glass-morphism gradient bar  ---------- */
+.top-bar{
+  position:sticky;
+  top:0;
+  z-index:1020;
+  height:64px;
+  padding:0 2rem;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  background:linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.18);
+  box-shadow:0 8px 32px rgba(31,38,135,.37);
+}
+
+/* left side */
+.top-bar__left{display:flex;align-items:center;gap:.5rem}
+.logo{
+  font-size:1.5rem;
+  font-weight:700;
+  color:#fff;
+  letter-spacing:1px;
+}
+.sub{
+  font-size:.85rem;
+  color:rgba(255,255,255,.8);
+  font-weight:300;
+}
+
+/* nav buttons */
+.top-bar__nav{display:flex;gap:.6rem}
+.role-btn{
+  padding:.35rem .9rem;
+  font-size:.8rem;
+  font-weight:500;
+  color:#fff;
+  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;
+  transition:all .3s ease;
+  backdrop-filter:blur(4px);
+}
+.role-btn:hover{
+  background:rgba(255,255,255,.3);
+  transform:translateY(-2px);
+  box-shadow:0 4px 20px rgba(0,0,0,.2);
+}
+
+/* mobile collapse (optional) */
+@media (max-width:576px){
+  .top-bar{padding:0 1rem}
+  .sub{display:none}
+  .role-btn{font-size:.75rem;padding:.3rem .7rem}
+}
